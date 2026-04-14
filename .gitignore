@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Large CSV files in raw (>50MB) — cleaned CSVs ARE tracked
+data/raw/*.csv
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/

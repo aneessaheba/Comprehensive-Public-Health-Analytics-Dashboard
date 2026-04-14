@@ -1,0 +1,51 @@
+=============================================================
+FINDINGS SUMMARY — Comprehensive Public Health Analytics Dashboard
+Generated: CDC PLACES 2025 (Age-Adjusted Prevalence)
+=============================================================
+
+1. TOP 10 COUNTIES BY DIABETES PREVALENCE
+------------------------------------------
+    LocationID LocationName StateDesc  Data_Value
+1         1011      Bullock   Alabama        21.3
+2         1063       Greene   Alabama        21.1
+3         1105        Perry   Alabama        20.5
+4         1085      Lowndes   Alabama        19.4
+5         1131       Wilcox   Alabama        19.1
+6        13243     Randolph   Georgia        18.9
+7        13193        Macon   Georgia        18.5
+8        13259      Stewart   Georgia        18.4
+9        13141      Hancock   Georgia        18.3
+10        1119       Sumter   Alabama        18.2
+
+2. OBESITY–DIABETES CORRELATION (County Level)
+-----------------------------------------------
+Pearson r = 0.7934  |  R² = 0.6295  |  p = 1.5575e-137
+Counties analysed: 630
+
+Interpretation:
+  A high R² indicates that obesity prevalence is a strong predictor
+  of diabetes prevalence across US counties, consistent with the
+  established clinical relationship between the two conditions.
+
+3. AVERAGE DIABETES PREVALENCE BY US REGION
+--------------------------------------------
+             Avg_%  Median_%  N_rows
+Region                              
+Appalachian  13.50     13.30     213
+Southeast    11.95     11.65     142
+Pacific      10.33     10.10      92
+Other        10.30     10.30       1
+Midwest       9.99     10.00     110
+Southwest     9.03      8.90      79
+Northeast     9.02      8.80      13
+
+Interpretation:
+  Appalachian and Southeast regions consistently show higher diabetes
+  burden, reflecting known socioeconomic and dietary risk factors.
+  Pacific and Northeast regions trend lower, correlating with higher
+  median incomes and greater healthcare access.
+
+=============================================================
+Data source : CDC PLACES 2025  (https://data.cdc.gov/resource/swc5-untb.csv)
+Pipeline    : scripts/download_data.py → clean_data.py → analyze.py
+=============================================================
